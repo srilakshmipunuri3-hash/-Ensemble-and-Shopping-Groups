@@ -1,0 +1,14 @@
+CLUSTERING OBSERVATIONS REPORT
+Data: 30 synthetic observations with two features (visits per month, spending units).
+Seed: 42. Features were standardized using StandardScaler before clustering.
+Parameters: K-Means(n_clusters=3, n_init=10); Hierarchical(Agglomerative, n_clusters=3, Ward linkage);
+DBSCAN(eps=0.55, min_samples=3).
+
+K-Means: labels/counts = 0:10, 1:10, 2:10; noise points = 0.
+Hierarchical: labels/counts = 0:10, 1:10, 2:10; noise points = 0.
+DBSCAN: labels/counts = 0:10, 1:10, 2:10; noise points = 0.
+
+PCA explained variance ratios: PC1=0.7184, PC2=0.2816.
+Total variance represented by two components: 1.0000.
+Observation: K-Means and hierarchical clustering are configured to return three groups, while DBSCAN determines groups from density and may label some observations as noise (-1).
+Important: these are algorithm-generated groups in synthetic data, not proven or validated customer categories.
